@@ -4,4 +4,5 @@
 <br/>
 <br/>
 # Prints
-`[print 1](https://i.postimg.cc/3JDT1bXk/print-1.jpg)`
+
+![print 1](https://github.com/user-attachments/assets/9d94a91e-b15b-421f-9fd0-bb8c0863f740)
