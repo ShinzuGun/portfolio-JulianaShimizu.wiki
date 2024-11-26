@@ -3,7 +3,11 @@
 Posso encontrar tudo que foi necessário até o momento, atualizando com o tempo.
 
 -Links
+`<br/>`
 -Assets
+`<br/>`
 -Content
--Cores 
+`<br/>`
+-Cores
+`<br/>`
 -Fontes
