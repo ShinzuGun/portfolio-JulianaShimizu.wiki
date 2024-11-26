@@ -9,5 +9,5 @@ Posso encontrar tudo que foi necessário até o momento, atualizando com o tempo
 -Content
 `<br/>`
 -Cores
-`<br/>`
+<br/>
 -Fontes
