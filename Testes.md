@@ -4,4 +4,4 @@
 <br/>
 <br/>
 # Prints
-![]([url=https://postimages.org/][img]https://i.postimg.cc/3JDT1bXk/print-1.jpg[/img][/url])
+`[print 1](https://i.postimg.cc/3JDT1bXk/print-1.jpg)`
